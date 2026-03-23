@@ -1,0 +1,30 @@
+# Nuxt
+.nuxt
+.output
+.data
+.cache
+
+# Dependencies
+node_modules
+
+# Build
+dist
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode
+.idea
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage
